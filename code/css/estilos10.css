@@ -1,0 +1,28 @@
+main {
+  display: grid;
+  grid-template-areas: "a b c";
+  grid-template-columns: repeat(3, 1f);
+  grid-template-rows: 1 1fr;
+  gap: 20px;
+}
+
+.ul1 {
+  padding: 10px;
+  grid-area: a;
+  border: 1px solid black;
+  list-style: none;
+}
+
+.ul2 {
+  padding: 10px;
+  grid-area: b;
+  border: 1px solid black;
+  list-style: none;
+}
+
+.ul3 {
+  padding: 10px;
+  grid-area: c;
+  border: 1px solid black;
+  list-style: none;
+}

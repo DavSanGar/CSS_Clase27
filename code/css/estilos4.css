@@ -1,0 +1,56 @@
+main {
+  text-align: center;
+  height: 300px;
+  width: 650px;
+  background-color: rgb(238, 235, 235);
+  padding: 10px;
+}
+
+table {
+  text-align: start;
+  width: 650px;
+  justify-items: start;
+  border-collapse: collapse;
+  height: 300px;
+}
+
+thead th {
+  background-color: white;
+  height: 30px;
+}
+
+tr:nth-of-type(even) {
+  background-color: rgb(255, 255, 255);
+}
+
+tr:nth-of-type(odd) {
+  background-color: rgb(190, 187, 187);
+}
+
+th {
+  text-align: start;
+}
+
+.progress {
+  display: inline-block;
+  background-color: green;
+  width: 60px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.open {
+  display: inline-block;
+  background-color: rgb(225, 210, 11);
+  width: 4cqi;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.onhold {
+  display: inline-block;
+  background-color: rgb(230, 53, 13);
+  width: 55px;
+  border-radius: 5px;
+  text-align: center;
+}

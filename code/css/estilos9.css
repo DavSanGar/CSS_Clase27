@@ -1,0 +1,31 @@
+ul {
+  width: 200px;
+  list-style: none;
+  border: 1px solid gray;
+  text-align: start;
+  padding: 10px;
+}
+
+li {
+  border-bottom: 1px solid gray;
+  display: flex;
+  justify-content: space-between;
+}
+
+li:hover {
+  background-color: blue;
+}
+
+li:last-of-type {
+  border-bottom: none;
+}
+
+.sp {
+  display: inline-block;
+  background-color: red;
+  color: white;
+  border-radius: 10px;
+  width: 20px;
+  text-align: center;
+  margin-right: 5px;
+}

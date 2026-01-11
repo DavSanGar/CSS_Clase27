@@ -1,0 +1,29 @@
+table {
+  width: 800px;
+  height: 200px;
+  border-collapse: collapse;
+}
+
+thead tr th {
+  background-color: black;
+  color: white;
+  height: 50px;
+  padding: 0;
+}
+
+th {
+  font-weight: 400;
+}
+
+tr:nth-of-type(odd) {
+  background-color: rgb(224, 224, 224);
+}
+
+.t2 {
+  border-radius: 20px;
+}
+
+.thead2 {
+  background-color: rgb(91, 213, 34);
+  color: white;
+}

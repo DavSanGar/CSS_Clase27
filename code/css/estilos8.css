@@ -1,0 +1,19 @@
+ul {
+  width: 200px;
+  list-style: none;
+  border: 1px solid gray;
+  text-align: start;
+  padding: 10px;
+}
+
+li {
+  border-bottom: 1px solid gray;
+}
+
+li:hover {
+  background-color: blue;
+}
+
+li:last-of-type {
+  border-bottom: none;
+}

@@ -1,0 +1,12 @@
+ul {
+  width: 200px;
+  list-style: none;
+}
+
+li {
+  border-bottom: 1px solid gray;
+}
+
+li:last-of-type {
+  border-bottom: none;
+}
